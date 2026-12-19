@@ -133,7 +133,8 @@ Although the evaluated models exhibited limited failure detection performance, t
 
 This learning experience establishes a foundation for future exploration of semiconductor process optimization, materials informatics, and applied machine learning. 
 
-##Author 
+## Author 
+
 **Dongeun (Erica) Seo**
 University of California, San Diego (UCSD) 
 
