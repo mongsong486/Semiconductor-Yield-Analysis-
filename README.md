@@ -138,7 +138,7 @@ This learning experience establishes a foundation for future exploration of semi
 University of California, San Diego (UCSD) 
 
 - **Major:** NanoEngineering
-- **Intended Minors:** Data Science and Mathematics
+- **Minors:** Data Science and Mathematics
 - **Research Interests:** Semiconductor, Nanoelectronics, Nanomedicine, Materials Informatics, and Applied Machine Learning. 
 
 
